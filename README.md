@@ -47,6 +47,8 @@ El repositorio incluye un workflow en `.github/workflows/pages.yml` que publica 
 
 La dirección prevista será `https://ronniesanti12-dev.github.io/20-piezas/`, una vez que la primera publicación termine correctamente.
 
+Despliegue: el workflow se ejecuta automáticamente al actualizar `main`.
+
 ## Validación antes de escalar
 
 Primero prueba el concepto con 10–20 personas reales. Mide cuántas personas empiezan un proyecto, cuántas aportan una pieza, cuántos proyectos llegan a 20 y cuántos usuarios comparten o invitan a alguien. Esa evidencia dirá si la mecánica merece convertirse en producto.
