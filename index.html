@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0b0f">
+  <meta name="description" content="Veinte personas. Veinte piezas. Una creación colectiva. Entra y construye algo que nadie podría imaginar por separado.">
+  <meta property="og:title" content="20 PIEZAS — Nadie crea solo">
+  <meta property="og:description" content="Una idea colectiva está esperando tu pieza.">
+  <title>20 PIEZAS — Nadie crea solo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="#top" aria-label="20 Piezas, inicio"><span class="brand-icon"><i></i><i></i><i></i><i></i></span><span>20<span class="brand-faint">PIEZAS</span></span></a>
+    <nav><a href="#proyectos">Explorar</a><a href="#como-funciona">Cómo funciona</a></nav>
+    <button class="btn btn-dark btn-sm" data-open-create>Crear una idea <span>↗</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> UN EXPERIMENTO ABIERTO A INTERNET</p>
+        <h1>Nadie crea<br><em>solo.</em></h1>
+        <p class="hero-lead">Veinte personas. Veinte piezas. Una creación que ninguna habría imaginado por separado.</p>
+        <div class="hero-actions"><a class="btn btn-acid" href="#proyectos">Entra al experimento <span>↓</span></a><a class="quiet-link" href="#como-funciona">Descubre la idea <span>↗</span></a></div>
+        <div class="hero-foot"><span class="pulse"></span><b>20 plazas por proyecto</b><span class="muted">·</span><span class="muted">Una aportación por persona</span></div>
+      </div>
+      <div class="hero-graphic" aria-label="Veinte ideas conectadas alrededor de una creación">
+        <div class="grid-glow"></div><div class="orbit orbit-a"></div><div class="orbit orbit-b"></div><div class="orbit orbit-c"></div>
+        <div class="core"><strong>20</strong><small>PERSONAS<br>UNA CREACIÓN</small></div>
+        <span class="float-chip chip-a">✳</span><span class="float-chip chip-b">◈</span><span class="float-chip chip-c">⌁</span><span class="float-chip chip-d">✦</span><span class="float-chip chip-e">⌘</span>
+        <div class="graphic-caption"><span></span> CONSTRUYENDO EN COMÚN <b>001—∞</b></div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true"><div>NO HAY ESPECTADORES <b>✳</b> SOLO PARTICIPANTES <b>✳</b> CADA IDEA CAMBIA EL RESULTADO <b>✳</b> NO HAY ESPECTADORES <b>✳</b> SOLO PARTICIPANTES <b>✳</b></div></div>
+
+    <section class="section wrap" id="proyectos">
+      <div class="section-head"><div><p class="eyebrow muted">01 / EN MARCHA</p><h2>Ideas que necesitan<br><span>tu pieza.</span></h2><p class="section-sub">Entra en una creación o abre una desde cero.</p></div><button class="btn btn-outline" data-open-create>＋ Crear experimento</button></div>
+      <div class="tools-row"><div class="filters" role="group" aria-label="Filtrar proyectos"><button class="filter active" data-filter="all">Todos</button><button class="filter" data-filter="world">Mundos</button><button class="filter" data-filter="story">Historias</button><button class="filter" data-filter="object">Objetos</button><button class="filter" data-filter="mine">Los míos</button></div><span class="tools-note"><span class="live-dot"></span> IDEAS ABIERTAS</span></div>
+      <div class="project-grid" id="project-grid" aria-live="polite"></div>
+      <div class="empty-state hidden" id="empty-state"><span>✳</span><h3>Este espacio está esperando una idea.</h3><p>Podrías ser la primera persona en empezarla.</p><button class="btn btn-acid" data-open-create>Crear el primer experimento ↗</button></div>
+      <p class="demo-disclaimer"><b>NOTA DE PROTOTIPO:</b> esta versión guarda los datos solo en este navegador. La colaboración entre dispositivos se activará al conectar una base de datos.</p>
+    </section>
+
+    <section class="manifesto" id="como-funciona"><div class="wrap"><p class="eyebrow muted">02 / LA REGLA DEL JUEGO</p><div class="manifesto-grid"><div><h2>Una regla.<br><span>Veinte perspectivas.</span></h2><p class="manifesto-copy">No vienes a mirar lo que otros hacen. Vienes a dejar algo que cambie el resultado.</p></div><div class="steps"><article><b>01</b><div><h3>Abre una idea</h3><p>Propón algo que merezca existir: un mundo, una historia o un objeto imposible.</p></div></article><article><b>02</b><div><h3>Aporta una pieza</h3><p>Veinte personas tienen una oportunidad cada una. Tu aportación forma parte del proyecto.</p></div></article><article><b>03</b><div><h3>Descubre en qué se convierte</h3><p>Cuando se reúnen veinte piezas, llega el momento de convertirlas en una creación colectiva.</p></div></article></div></div></div></section>
+
+    <section class="closing"><div class="closing-orbit"><i></i></div><p class="eyebrow">03 / AHORA TE TOCA</p><h2>La próxima idea<br>puede empezar <em>aquí.</em></h2><p>No necesitas experiencia. Solo una pieza que aportar.</p><button class="btn btn-acid" data-open-create>Lanzar un experimento <span>↗</span></button></section>
+  </main>
+
+  <footer class="footer wrap"><a class="brand" href="#top"><span class="brand-icon"><i></i><i></i><i></i><i></i></span><span>20<span class="brand-faint">PIEZAS</span></span></a><span>HECHO ENTRE TODOS · 2026</span><a href="#top">Volver arriba ↑</a></footer>
+
+  <dialog class="modal" id="create-modal"><form class="modal-panel" id="create-form"><button class="close" type="button" data-close="create-modal" aria-label="Cerrar">×</button><p class="eyebrow muted">NUEVO EXPERIMENTO / 01</p><h2>Empieza algo<br><em>inesperado.</em></h2><label for="title">Nombre de la idea</label><input id="title" name="title" maxlength="58" placeholder="Ej. Inventemos un planeta nuevo" required><label for="description">¿Qué vais a construir?</label><textarea id="description" name="description" rows="3" maxlength="180" placeholder="Explica qué puede aportar cada persona..." required></textarea><label for="type">Tipo de experimento</label><select id="type" name="type"><option value="world">Crear un mundo</option><option value="story">Inventar una historia</option><option value="object">Diseñar un objeto</option></select><p class="field-title">¿Quién puede encontrarlo?</p><div class="visibility"><label><input type="radio" name="visibility" value="public" checked><span><b>◉ Público</b><small>Aparece en explorar.</small></span></label><label><input type="radio" name="visibility" value="private"><span><b>⌑ Privado</b><small>Solo visible en tu navegador.</small></span></label></div><p class="hint">✳ <span>20 plazas. Una pieza por participante. En esta demo, los proyectos se guardan localmente.</span></p><button class="btn btn-acid btn-full" type="submit">Crear proyecto ↗</button><p class="error" id="create-error" role="alert"></p></form></dialog>
+
+  <dialog class="modal" id="detail-modal"><div class="modal-panel detail-panel"><button class="close" type="button" data-close="detail-modal" aria-label="Cerrar">×</button><div id="detail-content"></div></div></dialog>
+  <dialog class="modal" id="piece-modal"><form class="modal-panel" id="piece-form"><button class="close" type="button" data-close="piece-modal" aria-label="Cerrar">×</button><p class="eyebrow muted">TU PIEZA / TU HUELLA</p><h2>Añade algo<br><em>que importe.</em></h2><label for="participant">Tu nombre o apodo</label><input id="participant" name="participant" maxlength="24" placeholder="¿Cómo te llamamos?" required><label for="piece">Tu aportación</label><textarea id="piece" name="piece" rows="4" maxlength="240" placeholder="Una idea, detalle o elemento que sume..." required></textarea><p class="hint">✳ <span>Una aportación por navegador y proyecto en esta demo.</span></p><button class="btn btn-acid btn-full" type="submit">Añadir mi pieza ↗</button><p class="error" id="piece-error" role="alert"></p></form></dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
